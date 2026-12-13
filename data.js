@@ -1,6 +1,6 @@
 // data.js
 const SUPABASE_URL = "https://lcnnwkcnbxncemnqfbdu.supabase.co";
-const SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imxjbm53a2NuYnhuY2VtbnFmYmR1Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTYzMTc5NzIsImV4cCI6MjExMTg5Mzk3Mn0.Fhyaog3zlC_nEv_6vTqW8bgoYqAGiqdn_tL_594d6jw";
+const SUPABASE_ANON_KEY = "sb_publishable_I-xjFl4jZhKUEHh4pdnPNA_FZwk13XR";
 
 const DATA = {
   news: [
